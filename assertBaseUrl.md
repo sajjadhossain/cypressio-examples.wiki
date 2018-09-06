@@ -1,5 +1,3 @@
-# assertBaseUrl
-
 This method can only really be used after `visit('/')` or `cy.visitBaseUrl('')`. In order to use this command to assert against another page, duplicate it, and change the fixtures it asserts against in `fixtures/test-application/elements/baseUrl.js` and change the loop logic in `cypress/support/assertions/baseUrl.js`.
 
 We should use Cypress commands in this fashion because it is both modular and allows us to reuse the commands dynamically.
